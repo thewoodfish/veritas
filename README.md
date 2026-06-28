@@ -108,7 +108,7 @@ Issuer's machine (private)                    Public / On-chain
 
 Two UIs, kept deliberately separate:
 
-- **`/issuer`** — internal tool. The issuer sees their own balances (fine — it's their data), the local solvency prediction, and the proof generation flow. This page should never be recorded in a public demo.
+- **`/issuer`** — internal tool. The issuer sees their own balances (fine — it's their data), the local solvency prediction, and the proof generation flow.
 - **`/verify`** — public. Shows only the on-chain result: verdict, liabilities, ledger number, account commitment. Has a History tab (last 20 proofs) and a Circuit tab (the actual Noir source that was proven).
 
 ---
