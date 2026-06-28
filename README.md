@@ -409,7 +409,6 @@ Stellar issuers hold reserves in USDC, EURC, tokenized Treasuries, and other ass
 - That the balances were read from chain rather than fabricated
 - That the circuit input matches the issuer's actual full reserve position
 
-State these clearly to any user of this system. The value proposition is narrower than a full audit but much more frequent and verifiable by anyone.
 
 ---
 
