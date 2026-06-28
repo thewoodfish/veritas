@@ -15,6 +15,7 @@ interface ProofResult {
   publicInputsHex: string;
   vkHex: string;
   liabilities: string;
+  accountCommitmentHex: string;
 }
 
 function xlmFromStroops(stroops: number): string {
@@ -264,6 +265,12 @@ export default function IssuerPage() {
               <div className="flex justify-between text-gray-500">
                 <span>Public inputs</span>
                 <span className="tabular-nums">{proof.publicInputsHex.length / 2} bytes</span>
+              </div>
+              <div className="flex justify-between text-gray-500">
+                <span>Account commitment</span>
+                <span className="font-mono text-gray-400" title={proof.accountCommitmentHex}>
+                  0x{proof.accountCommitmentHex.slice(0, 8)}…{proof.accountCommitmentHex.slice(-6)}
+                </span>
               </div>
               <div className="text-green-500 pt-1">✓ Proof generated — ready to submit</div>
             </div>
