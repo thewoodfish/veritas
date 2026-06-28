@@ -141,3 +141,16 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Rust build artifacts
+target/
+
+# Noir / Barretenberg artifacts (keep source, exclude generated)
+circuits/*/target/
+
+# Sensitive: generated proofs contain witness-adjacent data — don't commit
+# (the proof itself is fine to share but Prover.toml has actual balances)
+circuits/*/Prover.toml
+
+# Frontend env (contains contract ID — not secret but environment-specific)
+frontend/.env.local
